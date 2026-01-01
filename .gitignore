@@ -1,13 +1,3 @@
 node_modules/
 coverage/
-package/
-reports/
 build/
-docs/.vitepress/cache/
-yarn.lock
-pnpm-lock.yaml
-temp
-jsr.json
-.npmrc
-package-lite.json
-package-main.json
