@@ -25,4 +25,4 @@ for (const file of fs.globSync('**/*.ts', { cwd: srcDir })) {
   fs.writeFileSync(path.join(targetDir, name + '.d.ts'), declaration as string)
 }
 
-console.log('build:oxc — ok')
+console.log('build — ok')

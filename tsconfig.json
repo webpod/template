@@ -13,10 +13,6 @@
     "forceConsistentCasingInFileNames": true,
     "allowJs": false
   },
-  "ts-node": {
-    "transpileOnly": true,
-    "files": true,
-  },
   "include": [
     "src"
   ],

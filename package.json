@@ -14,18 +14,12 @@
   },
   "scripts": {
     "build": "concurrently 'npm:build:*'",
-    "build:esm": "node scripts/build-oxc.ts",
-    "build:pkgjson": "node scripts/build-pkgjson.ts",
-    "build:jsr": "node scripts/build-jsr.ts",
-    "_build:dts": "tsc --emitDeclarationOnly --outDir build",
-    "_build:dual": "node scripts/build-esbuild.ts --hybrid --format=cjs",
+    "build:esm": "node scripts/build.ts",
+    "build:dts": "tsc --emitDeclarationOnly --outDir build",
     "test": "concurrently 'npm:test:*'",
     "test:unit": "vitest run --coverage --config ./vitest.config.js",
-    "test:size": "size-limit",
-    "test:jsr": "jsr publish --dry-run",
     "test:audit": "npm audit",
-    "smoke:esm": "node test/smoke/index.test.mjs",
-    "smoke:cjs": "node test/smoke/index.test.cjs"
+    "smoke:esm": "node test/smoke/index.test.mjs"
   },
   "homepage": "https://github.com/webpod/template#readme",
   "repository": {
@@ -36,22 +30,12 @@
     "url": "https://github.com/webpod/template/issues"
   },
   "license": "MIT",
-  "author": "Webpod <https://webpod.dev/>",
+  "author": "Webpod <https://webpod.dev>",
   "devDependencies": {
-    "@size-limit/file": "^11.2.0",
     "@types/node": "^24.10.0",
     "@vitest/coverage-v8": "^4.0.8",
     "concurrently": "^9.2.1",
-    "esbuild": "^0.25.12",
-    "esbuild-node-externals": "^1.18.0",
-    "esbuild-plugin-entry-chunks": "^0.1.17",
-    "esbuild-plugin-extract-helpers": "^0.0.6",
-    "esbuild-plugin-hybrid-export": "^0.3.1",
-    "esbuild-plugin-transform-hook": "^0.2.0",
-    "jsr": "^0.13.5",
-    "minimist": "^1.2.8",
     "oxc-transform": "^0.96.0",
-    "size-limit": "^11.2.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.8"
   }
